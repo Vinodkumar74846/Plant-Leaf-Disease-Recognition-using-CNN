@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Plant Disease Detection using Deep Learning and Fertilizer Recommendation.</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="..img/favicon.png" rel="icon">
+  <link href="..apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Marcellus:wght@400&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="../static/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../static/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../static/assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="../static/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="../static/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="../static/assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: AgriCulture
+  * Template URL: https://bootstrapmade.com/agriculture-bootstrap-website-template/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="services-page">
+
+  <header id="header" class="header d-flex align-items-center position-relative">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <img src="../static/assets/img/logo.png" alt="ss">
+        <!-- <h1 class="sitename">AgriCulture</h1>  -->
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="{{ url_for('first')}}">Home</a></li>
+          <li><a href="{{ url_for('index')}}">Preview</a></li>
+          <li><a href="{{ url_for('graph')}}">Accuracy Graph</a></li>
+          <li><a href="{{ url_for('chart')}}">Chart</a></li>
+          <li><a href="{{ url_for('first')}}">Logout</a></li>
+       
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background" data-aos="fade" style="background-image: url(../static/assets/img/hero_4.jpg);">
+      <div class="container position-relative">
+        <h1>Chart</h1>
+        
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="">Plant Disease Detection using Deep Learning and Fertilizer Recommendation.</a></li>
+            
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Static Visualization Chart</h2>
+        <p>Plant Disease Detection using Deep Learning and Fertilizer Recommendation.</p>
+      </div><!-- End Section Title -->
+      
+      <html lang="en">
+
+      <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+       
+      
+        <!-- Fonts and CSS -->
+        
+        <style>
+          /* Style to center the pie chart */
+          #chart-container {
+            display: flex;
+            justify-content: center; /* Horizontal centering */
+            align-items: center;    /* Vertical centering */
+            height: 100vh;          /* Full viewport height */
+          }
+      
+          /* Adjust the page to remove extra margin and padding */
+          body {
+            margin: 0;
+            padding: 0;
+          }
+        </style>
+        <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+        <script type="text/javascript">
+          google.charts.load("current", { packages: ["corechart"] });
+          google.charts.setOnLoadCallback(drawChart);
+      
+          function drawChart() {
+            var data = google.visualization.arrayToDataTable([
+              ['Class', 'Percentage'],
+              ['Apple___Apple_scab', 3.38],
+              ['Apple___Black_rot', 2.76],
+              ['Apple___Cedar_apple_rust', 2.21],
+              ['Apple___healthy', 3.35],
+              ['Blueberry___healthy', 1.79],
+              ['Cherry_(including_sour)___Powdery_mildew', 2.46],
+              ['Cherry_(including_sour)___healthy', 1.12],
+              ['Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot', 3.58],
+              ['Corn_(maize)___Common_rust_', 2.24],
+              ['Corn_(maize)___Northern_Leaf_Blight', 3.24],
+              ['Corn_(maize)___healthy', 2.68],
+              ['Grape___Black_rot', 2.01],
+              ['Grape___Esca_(Black_Measles)', 1.68],
+              ['Grape___Leaf_blight_(Isariopsis_Leaf_Spot)', 1.34],
+              ['Grape___healthy', 3.02],
+              ['Orange___Haunglongbing_(Citrus_greening)', 4.02],
+              ['Peach___Bacterial_spot', 3.13],
+              ['Peach___healthy', 2.12],
+              ['Pepper,_bell___Bacterial_spot', 2.46],
+              ['Pepper,_bell___healthy', 2.35],
+              ['Potato___Early_blight', 2.79],
+              ['Potato___Late_blight', 2.57],
+              ['Potato___healthy', 2.01],
+              ['Raspberry___healthy', 1.12],
+              ['Soybean___healthy', 1.79],
+              ['Squash___Powdery_mildew', 3.02],
+              ['Strawberry___Leaf_scorch', 1.56],
+              ['Strawberry___healthy', 1.90],
+              ['Tomato___Bacterial_spot', 3.80],
+              ['Tomato___Early_blight', 3.58],
+              ['Tomato___Late_blight', 3.35],
+              ['Tomato___Leaf_Mold', 3.13],
+              ['Tomato___Septoria_leaf_spot', 2.68],
+              ['Tomato___Spider_mites Two-spotted_spider_mite', 2.46],
+              ['Tomato___Target_Spot', 2.24],
+              ['Tomato___Tomato_Yellow_Leaf_Curl_Virus', 2.90],
+              ['Tomato___Tomato_mosaic_virus', 2.68],
+              ['Tomato___healthy', 3.13]
+            ]);
+      
+            var options = {
+              title: 'Class Distribution in Percentage',
+              is3D: true,
+              pieSliceText: 'percentage',
+              legend: { position: 'right' }
+            };
+      
+            var chart = new google.visualization.PieChart(document.getElementById('piechart_3d'));
+            chart.draw(data, options);
+          }
+        </script>
+      </head>
+      
+      <body>
+        <!-- Chart Container -->
+        <div id="chart-container">
+          <div id="piechart_3d" style="width: 2000px; height: 700px;"></div>
+        </div>
+      </body>
+      
+      </html>
+      
+      
+
+
+
+
+
+
+    </section><!-- /Services Section -->
+
+    <!-- About Section -->
+    
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="footer-top">
+      <div class="container">
+        <div class="row gy-4">
+         
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright text-center">
+      <div class="container d-flex flex-column flex-lg-row justify-content-center justify-content-lg-between align-items-center">
+ 
+        </div>
+
+        <div class="social-links order-first order-lg-last mb-3 mb-lg-0">
+          
+        </div>
+
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="../static/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../static/assets/vendor/php-email-form/validate.js"></script>
+  <script src="../static/assets/vendor/aos/aos.js"></script>
+  <script src="../static/assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="../static/assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="../static/assets/js/main.js"></script>
+
+</body>
+
+</html>
